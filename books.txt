@@ -1,0 +1,13 @@
+1001 | himu | humayun ahmed | 500 | 1 | 9
+1002 | motichur | begum rokeya | 400 | 7 | 6
+1003 | animal farm | george orwell | 800 | 5 | 4
+1004  | the book thief | markus zusak   | 900  | 4  | 4
+1005  | little women   | louisa         | 1300 | 3  | 3
+1006  | chokher bali   | robindronath   | 500  | 11 | 11
+1007  | pother pachali | bivhutivhushon | 800  | 7  | 7
+1008  | shesher kobita | robindronath   | 870  | 3  | 3
+1009 | beloved | toni | 1100 | 4 | 4
+1010 | a little life | hanya | 1200 | 3 | 2
+1011  | the giver      | lois           | 1200 | 2  | 2
+1012  | little women   | louisa         | 1300 | 3  | 3
+1013  | choker bali    | robindronath   | 5500 | 11 | 11

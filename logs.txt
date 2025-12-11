@@ -1,0 +1,7 @@
+Taken | BookID: 1001 | himu | StudentID: 1432 | Date: Tue Dec  9 01:03:50 PM UTC 2025
+Taken | BookID: 1002 | motichur | StudentID: 1214 | Date: Tue Dec  9 01:04:12 PM UTC 2025
+Returned | BookID: 1001 | himu | StudentID: 1432 | Date: Tue Dec  9 01:05:05 PM UTC 2025
+Taken | BookID: 1003 | animal farm | StudentID: 1213 | Date: Tue Dec  9 01:06:23 PM UTC 2025
+Taken | BookID: 1010 | a little life | StudentID: 1111 | Date: Tue Dec  9 01:06:51 PM UTC 2025
+Taken | BookID: 1009 | beloved | StudentID: 1222 | Date: Tue Dec  9 07:27:46 PM UTC 2025
+Returned | BookID: 1009 | beloved | StudentID: 1222 | Date: Tue Dec  9 07:29:13 PM UTC 2025
